@@ -10,4 +10,5 @@ Main tasks:
 6. Improve the RobustMQ website and technical documentation
 7. Find someone who is interested in Rust or middleware to build a great foundation together
 
+Release planning:
 [《RobustMQ Release Planing》(中文版)](https://shimo.im/docs/473QMlB9dQcRZm3w)
